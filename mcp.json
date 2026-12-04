@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "omnifire": {
+      "url": "https://mcp.omnifire.app/mcp",
+      "auth": {
+        "CLIENT_ID": "https://omnifire.app/oauth/clients/cursor.json",
+        "scopes": ["omnifire:read", "omnifire:write", "offline_access"]
+      }
+    }
+  }
+}
